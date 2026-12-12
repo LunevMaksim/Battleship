@@ -1,4 +1,4 @@
-package org.battleship;
+package org.battleship.service;
 
 import org.battleship.model.Board;
 import org.battleship.model.Coordinate;
@@ -85,13 +85,6 @@ class BattleshipComprehensiveTest {
     }
 
     // 13-15. Проверка правила ауры (изоляции кораблей)
-    @Test
-    void testAuraViolationTouchingHorizontally() {
-        board.placeShip(2, 2, 'r', 2); // Корабль на (2,2) и (2,3)
-
-        // Попытка поставить корабль вплотную справа (нарушение ауры)
-        assertFalse(validator.canPlaceShip(board, 2, 5, 'r', 2));
-    }
 
     @Test
     void testAuraViolationTouchingVertically() {

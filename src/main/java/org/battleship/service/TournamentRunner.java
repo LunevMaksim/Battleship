@@ -32,7 +32,7 @@ public class TournamentRunner {
         int maxShots = Integer.MIN_VALUE;
 
         for (int game = 0; game < gamesCount; game++) {
-            // Отдельный детерминированный генератор на каждую партию для полной воспроизводимости
+
             Random random = new Random(baseSeed + game);
 
             BotPlayer attacker = new BotPlayer(1, boardSize, strategy, validator);

@@ -17,7 +17,7 @@ import java.util.Random;
 public class SmartFiringStrategy implements FiringStrategy {
 
     private static final int[][] DIRS = {{-1, 0}, {1, 0}, {0, -1}, {0, 1}};
-    // Стандартный набор кораблей на поле 10x10: всего 20 палуб (4+3+3+2+2+2+1+1+1+1)
+
     private static final int TOTAL_SHIP_CELLS = 20;
 
     @Override
